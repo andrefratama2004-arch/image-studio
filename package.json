@@ -1,0 +1,12 @@
+{
+  "name": "image-studio",
+  "version": "1.0.0",
+  "description": "Smart Image Studio — Background Remover, Batch Compressor, Social Crop & Color Filter 100% lokal di browser dengan TypeScript.",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
